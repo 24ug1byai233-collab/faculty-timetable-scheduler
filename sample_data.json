@@ -1,0 +1,173 @@
+{
+  "faculty": [
+    {
+      "faculty_id": "F001",
+      "name": "Asha Rao",
+      "department": "Computer Science",
+      "subjects": ["CS101", "CS201"],
+      "max_weekly_workload": 12,
+      "available_slots": []
+    },
+    {
+      "faculty_id": "F002",
+      "name": "Vivek Nair",
+      "department": "Computer Science",
+      "subjects": ["CS101", "CS202"],
+      "max_weekly_workload": 12,
+      "available_slots": []
+    },
+    {
+      "faculty_id": "F003",
+      "name": "Meera Iyer",
+      "department": "Computer Science",
+      "subjects": ["CS102", "CS201"],
+      "max_weekly_workload": 12,
+      "available_slots": []
+    },
+    {
+      "faculty_id": "F004",
+      "name": "Arjun Das",
+      "department": "Computer Science",
+      "subjects": ["CS102", "CS202"],
+      "max_weekly_workload": 12,
+      "available_slots": []
+    },
+    {
+      "faculty_id": "F005",
+      "name": "Sana Khan",
+      "department": "Computer Science",
+      "subjects": ["CS301", "CS401", "CSL1"],
+      "max_weekly_workload": 12,
+      "available_slots": []
+    },
+    {
+      "faculty_id": "F006",
+      "name": "Rohan Shah",
+      "department": "Computer Science",
+      "subjects": ["CS301", "CS401", "CSL1"],
+      "max_weekly_workload": 12,
+      "available_slots": []
+    }
+  ],
+  "subjects": [
+    {
+      "subject_code": "CS101",
+      "subject_name": "Programming Fundamentals",
+      "faculty_id": "",
+      "weekly_lectures": 4,
+      "credits": 4,
+      "duration": 1,
+      "course_type": "Theory",
+      "section": "B.Tech CSE - A",
+      "class_size": 36,
+      "room_type": "Classroom"
+    },
+    {
+      "subject_code": "CS102",
+      "subject_name": "Digital Logic Design",
+      "faculty_id": "",
+      "weekly_lectures": 3,
+      "credits": 3,
+      "duration": 1,
+      "course_type": "Theory",
+      "section": "B.Tech CSE - A",
+      "class_size": 36,
+      "room_type": "Classroom"
+    },
+    {
+      "subject_code": "CS201",
+      "subject_name": "Data Structures",
+      "faculty_id": "",
+      "weekly_lectures": 4,
+      "credits": 4,
+      "duration": 1,
+      "course_type": "Theory",
+      "section": "B.Tech CSE - B",
+      "class_size": 32,
+      "room_type": "Classroom"
+    },
+    {
+      "subject_code": "CS202",
+      "subject_name": "Discrete Mathematics",
+      "faculty_id": "",
+      "weekly_lectures": 3,
+      "credits": 3,
+      "duration": 1,
+      "course_type": "Theory",
+      "section": "B.Tech CSE - B",
+      "class_size": 32,
+      "room_type": "Classroom"
+    },
+    {
+      "subject_code": "CS301",
+      "subject_name": "Algorithm Design",
+      "faculty_id": "",
+      "weekly_lectures": 2,
+      "credits": 3,
+      "duration": 1,
+      "course_type": "Theory",
+      "section": "B.Tech CSE - A",
+      "class_size": 36,
+      "room_type": "Classroom"
+    },
+    {
+      "subject_code": "CS401",
+      "subject_name": "Database Systems",
+      "faculty_id": "",
+      "weekly_lectures": 3,
+      "credits": 3,
+      "duration": 1,
+      "course_type": "Theory",
+      "section": "B.Tech CSE - B",
+      "class_size": 32,
+      "room_type": "Classroom"
+    },
+    {
+      "subject_code": "CSL1",
+      "subject_name": "Programming Lab",
+      "faculty_id": "",
+      "weekly_lectures": 2,
+      "credits": 2,
+      "duration": 2,
+      "course_type": "Lab",
+      "section": "B.Tech CSE - A",
+      "class_size": 36,
+      "room_type": "Lab"
+    }
+  ],
+  "classrooms": [
+    {
+      "room_id": "R101",
+      "room_number": "R-101",
+      "capacity": 60,
+      "room_type": "Classroom"
+    },
+    {
+      "room_id": "R102",
+      "room_number": "R-102",
+      "capacity": 40,
+      "room_type": "Classroom"
+    },
+    {
+      "room_id": "R103",
+      "room_number": "R-103",
+      "capacity": 80,
+      "room_type": "Classroom"
+    },
+    {
+      "room_id": "LAB1",
+      "room_number": "Computer Lab 1",
+      "capacity": 40,
+      "room_type": "Lab"
+    }
+  ],
+  "timetable_metadata": {
+    "college_name": "DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING",
+    "academic_year": "2025-26",
+    "semester": "V",
+    "section": "B.Tech CSE - A",
+    "classroom_number": "R-101",
+    "version": "V1",
+    "effective_date": "01-08-2025"
+  }
+}

@@ -1,0 +1,3 @@
+__pycache__/
+.venv/
+data/college_data.json
